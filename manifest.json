@@ -1,0 +1,25 @@
+{
+  "name": "Portal Técnico FTTH - Base Sierras Chicas",
+  "short_name": "FTTH Sierras Chicas",
+  "description": "Buscador de NAP, Partición de 1° Nivel y Auditoría TAU Nova para técnicos FTTH - HUB VLD",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d16",
+  "theme_color": "#0b132b",
+  "icons": [
+    {
+      "src": "ICON.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "ICON.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
